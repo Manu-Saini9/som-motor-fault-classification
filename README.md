@@ -24,7 +24,7 @@ Activation heatmaps (blue = Good motor, red = Bad motor) consistently separated 
 
 **Sample heatmap (7×7, FFT-32):**
 
-![Heatmap 7x7 fft32](SOM/heatmap_7x7_fft32.png)
+![Heatmap 7x7 fft32](SOM/heatmap_7x7_fft32.png) 
 
 ---
 
